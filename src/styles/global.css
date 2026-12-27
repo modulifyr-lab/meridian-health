@@ -47,9 +47,7 @@
   }
 }
 
-@layer utilities {
-  .font-display { font-family: var(--font-display); }
-
+@layer components {
   .eyebrow {
     font-family: var(--font-body);
     font-weight: 700;
@@ -58,6 +56,11 @@
     font-size: 0.7rem;
     color: var(--color-gold);
   }
+}
+
+@layer utilities {
+  .font-display { font-family: var(--font-display); }
+
 
   .text-balance { text-wrap: balance; }
 }
